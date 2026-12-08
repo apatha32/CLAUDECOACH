@@ -6,3 +6,4 @@ date | problem | type | difficulty | minutes | score | hints used | trap/pattern
 2026-12-02 | mcq mixed x5 | mcq | mixed | - | 4/5 | 0 | git reset modes (--soft keeps staged, --hard discards)
 2026-12-02 | mcq python x5 | mcq | mixed | - | 4/5 | 0 | 'x or default' treats empty containers as missing; use 'is None'
 2026-12-08 | mcq mixed x5 | mcq | mixed | - | 4/5 | 0 | rebase rewrites hashes → force push; multi-select is all-or-nothing
+2026-12-08 | mcq python x5 | mcq | mixed | - | 3/5 | 0 | exact-match vs normalized compare (0 vs "0", case, spaces); split(sep) vs split() on empties
